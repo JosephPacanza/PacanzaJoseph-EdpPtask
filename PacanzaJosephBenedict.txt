@@ -1,0 +1,28 @@
+namespace PacanzaJosephBenedict
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Products_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Products products = new Products();
+            products.ShowDialog();
+            this.Close();
+        }
+
+        private void Order_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Order order = new Order();
+            order.ShowDialog();
+            this.Close();
+
+	    // sana matapos kuna please
+        }
+    }
+}
